@@ -1,0 +1,1 @@
+python train.py --cfg ./models/yolov5s-FasterNet+RFCBAMConv.yaml --data ./data/wb.yaml --epochs 300 --imgsz 1024  --name test_train

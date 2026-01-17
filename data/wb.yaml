@@ -1,0 +1,11 @@
+path: /workspace/dataset/dataset_yolo # dataset root dir
+train: images/train
+val: images/test
+test: images/test
+
+# Classes
+nc: 2
+names: ['airplane','ship']
+
+
+
